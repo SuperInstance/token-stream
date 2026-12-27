@@ -2,6 +2,7 @@
 //!
 //! Lexical token stream with position tracking, lookahead, and span management.
 
+#![forbid(unsafe_code)]
 pub mod lookahead;
 pub mod position;
 pub mod span;
